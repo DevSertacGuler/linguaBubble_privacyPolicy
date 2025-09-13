@@ -1,0 +1,66 @@
+Privacy Policy Outline and Sample Text
+
+Here's an outline you can use and some sample text that highlights the key points you mentioned.
+
+1. Heading and Introduction
+
+    Heading: "Privacy Policy" or "Lingua Bubble Privacy Policy"
+
+    Introduction: Briefly state what your policy covers.
+
+Sample Text:
+"This Privacy Policy outlines how Lingua Bubble handles data. We are committed to protecting your privacy and ensuring a safe user experience. This policy explains what information we do and do not collect, and how we use any non-personal data."
+
+2. Data We Do Not Collect
+
+    This is the most crucial part for your app. Explicitly state that you do not collect any personal data.
+
+Sample Text:
+"We do not collect any personally identifiable information from our users. This includes, but is not limited to:
+
+    Names
+
+    Email addresses
+
+    Phone numbers
+
+    Device IDs
+
+    Location data
+
+    Any other personal information that could identify you."
+
+3. Data We Collect (Non-Personal)
+
+    Explain that you may collect non-personal data, but only for specific, non-identifying purposes. Based on your description, this would relate to the app content and usage, not the user.
+
+Sample Text:
+"Our application may connect to a backend service to retrieve content for our games (Scrambled Word, Sentence Completion, Sentence Builder). This data includes the game content itself (words, sentences, etc.) in multiple languages. We do not link this data to individual users or devices. The purpose of this connection is solely to provide you with the game content you need to play."
+
+4. No Tracking or User Profiles
+
+    Reiterate that you do not track users or create profiles.
+
+Sample Text:
+"We do not track user behavior within the app and we do not build user profiles. Your activity is not logged or associated with any unique identifier. The data retrieval from our backend is a one-way process to deliver content to the app without storing any user-specific information on the server."
+
+5. Backend Connection and Data Transfer
+
+    Clarify the nature of the connection to your backend.
+
+Sample Text:
+"The only data exchange between your device and our backend service is the request and delivery of game content. This process does not involve the transfer of any personal or non-personal information about you, the user, to our servers."
+
+6. Contact Information
+
+    Provide a way for users to contact you with questions.
+
+Sample Text:
+"If you have any questions about this Privacy Policy, please contact us at: dev.sertacguler@gmail.com"
+
+7. Policy Updates
+
+    Mention that the policy may be updated in the future.
+
+Sample Text:
+"We may update this Privacy Policy from time to time. We encourage you to review this page periodically for any changes. Any changes will be effective immediately upon posting."
